@@ -1,0 +1,4 @@
+Cohort,Patients (n),Variables (p),Events / Deaths (%)
+METABRIC (Train),1584,2076,57.7
+METABRIC (Internal test),396,2076,57.83
+TCGA-BRCA (External validation),1082,2076,13.96

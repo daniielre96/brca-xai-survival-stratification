@@ -1,0 +1,9 @@
+Cohort,Treatment,Status,n,Events (%),ROC-AUC,95% CI
+METABRIC Test,Hormone Therapy,YES,243,60.5,0.778,"[0.715, 0.841]"
+METABRIC Test,Hormone Therapy,NO,153,53.6,0.672,"[0.578, 0.750]"
+METABRIC Test,Chemotherapy,YES,89,58.4,0.768,"[0.655, 0.859]"
+METABRIC Test,Chemotherapy,NO,307,57.7,0.748,"[0.694, 0.803]"
+METABRIC Test,Radiotherapy,YES,225,52.9,0.771,"[0.709, 0.826]"
+METABRIC Test,Radiotherapy,NO,171,64.3,0.69,"[0.604, 0.773]"
+TCGA-BRCA,Radiotherapy,YES,548,9.3,0.615,"[0.526, 0.691]"
+TCGA-BRCA,Radiotherapy,NO,433,13.4,0.624,"[0.542, 0.707]"

@@ -1,0 +1,9 @@
+Cohort,Feature Set,ROC-AUC,95% CI,PR-AUC
+METABRIC Test,AGE + Genes - Full Model (2076),0.7407,"[0.6887, 0.7901]",0.7794
+METABRIC Test,AGE Only - XGBoost (1 feature),0.6901,"[0.6372, 0.7396]",0.7632
+METABRIC Test,Genes Only - XGBoost (2075),0.6808,"[0.6248, 0.7302]",0.7412
+METABRIC Test,AGE Only - LogReg (1 feature),0.6761,"[0.6217, 0.7305]",0.7661
+TCGA-BRCA Ext,AGE + Genes - Full Model (2076),0.6199,"[0.5696, 0.6679]",0.2014
+TCGA-BRCA Ext,Genes Only - XGBoost (2075),0.5863,"[0.5415, 0.6320]",0.1804
+TCGA-BRCA Ext,AGE Only - XGBoost (1 feature),0.5693,"[0.5168, 0.6178]",0.1915
+TCGA-BRCA Ext,AGE Only - LogReg (1 feature),0.5646,"[0.5098, 0.6129]",0.1937
